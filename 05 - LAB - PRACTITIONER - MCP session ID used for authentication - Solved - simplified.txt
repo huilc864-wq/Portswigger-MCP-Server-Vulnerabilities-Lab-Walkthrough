@@ -68,9 +68,9 @@ Mcp-Session-Id: §YOUR-SESSION-ID§
 2. Go to **Payloads**.
 3. Select payload type **Numbers**.
 4. Configure:
-   - From: Your session ID
-   - To: `1`
-   - Step: `-1`
+    - From: Your session ID
+    - To: `1`
+    - Step: `-1`
 5. Start the attack.
 
 ### 5. Find the administrator session
